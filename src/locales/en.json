@@ -1,0 +1,99 @@
+{
+  "projects": "Projects",
+  "services": "Services",
+  "about": "About",
+  "contacts": "Contacts",
+  "lang": "Eng",
+  "cta": "Submit Request",
+  "approach": {
+    "label": "Approach",
+    "title": {
+      "line1": "What’s in our funnel?",
+      "line2": "Only strong solutions."
+    },
+    "subtitle": "Rabusta is when every stage of a project is roasted, brewed, and perfected",
+    "steps": [
+      {
+        "id": "01",
+        "title": "UX/UI Design",
+        "color": "#393939",
+        "icon": "/imgs/pencil-01.svg",
+        "description": "We create clear and attractive interfaces that not only look good — they drive conversions and enhance user experience."
+      },
+      {
+        "id": "02",
+        "title": "Animation & Interactivity",
+        "color": "#565656",
+        "icon": "/imgs/stars.svg",
+        "description": "We add motion where it fits. Animations make your site come alive, highlighting its style and engaging users without unnecessary noise."
+      },
+      {
+        "id": "03",
+        "title": "CMS & Custom Development",
+        "color": "#666666",
+        "icon": "/imgs/settings.svg",
+        "description": "We work with WordPress, Webflow, Tilda, or build your site from scratch. We select the right technology for your business and team needs."
+      },
+      {
+        "id": "04",
+        "title": "Full Cycle: From Idea to Launch",
+        "color": "#2866F7",
+        "icon": "/imgs/package-01.svg",
+        "description": "We handle the entire project: analysis, design, development, launch, and support. No need to piece together a team — we’ve got it all covered."
+      }
+    ]
+  },
+  "experience": {
+  "label": "Experience",
+  "title": {
+    "line1": "We don’t work for volume —",
+    "line2": "we brew for flavor"
+  },
+  "subtitle": "Here’s what’s already been served",
+  "more": "More projects",
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Completed projects"
+    },
+    {
+      "value": "≈35%",
+      "label": "Conversion increase after redesign"
+    },
+    {
+      "value": "7/10",
+      "label": "Clients come back again"
+    }
+  ],
+  "projects": [
+    { "image": "/imgs/project-1.jpg", "alt": "Project 1" },
+    { "image": "/imgs/project-2.jpg", "alt": "Project 2" },
+    { "image": "/imgs/project-3.jpg", "alt": "Project 3" }
+  ]
+},
+"footer": {
+  "contactLabel": "Contact",
+  "title": {
+    "line1": "Ready to see how Rabusta",
+    "line2": "can transform your business online?"
+  },
+  "subtitle": {
+    "line1": "Leave a request — we’ll get in touch",
+    "line2": "to discuss your project"
+  },
+  "phone": "Phone",
+  "whatsapp": "WhatsApp",
+  "form": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Daryl",
+    "contactLabel": "Contact",
+    "contactPlaceholder": "Phone or Email",
+    "commentLabel": "Comment",
+    "commentPlaceholder": "Project details",
+    "submit": "Send",
+    "note": "After your request, we'll provide a free consultation and suggest a site structure tailored to your project."
+
+  }
+}
+
+}

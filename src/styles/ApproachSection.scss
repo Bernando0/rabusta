@@ -1,0 +1,176 @@
+.approach {
+  padding: 7rem 0 0 0;
+  background: #f9f9f9;
+  color: #000;
+
+  .approach-header {
+    margin-bottom: 2rem;
+    display: flex;
+    width: 80vw;
+    margin: auto;
+
+    .left-block {
+      flex: 1;
+      display: flex;
+    //   align-items: center;
+    //   justify-content: center;
+    }
+    .right-block {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      width: 50vw !important;
+    }
+    .label {
+      color: #999;
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+      font-weight: 400;
+    }
+
+    h2 {
+      font-size: 2.6rem;
+      font-weight: 400;
+      line-height: 1.2;
+    //   margin-bottom: 1rem;
+    }
+
+    .sub {
+      font-size: 2.1rem;
+      color: #888;
+      max-width: 600px;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .steps {
+  width: 100%;
+  margin-top: 4rem;
+
+  .step {
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 0;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    &:hover .step-description {
+      max-height: 300px !important;
+      opacity: 1 !important;
+      padding-bottom: 1.4rem !important;
+    }
+
+    .step-header {
+      display:  flex;
+      grid-template-columns: 60px 40px 1fr;
+      align-items: center;
+      padding: 1.4rem 0;
+      width: 80vw;
+        margin: auto;
+
+         .step-left{
+            flex: 1;
+            display: flex;
+         }
+         .step-right{
+            flex: 1;
+            display: flex;
+            align-items: center;
+            max-width: 40vw;
+
+             .step-description {
+      max-height: 0;
+      opacity: 0;
+      font-size: 1.1rem !important;
+      font-weight: 400;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    //   padding: 0 2rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #ddd;
+      max-width: 40vw;
+        margin: auto;
+
+    }
+
+    
+         }
+
+      .step-id {
+        font-size: 1.4rem;
+        font-weight: 400;
+      }
+
+      .step-icon img {
+        width: 24px;
+        height: 24px;
+        filter: brightness(100);
+        margin-right: 1rem;
+      }
+
+      .step-title {
+        font-size: 1.4rem;
+        font-weight: 400;
+      }
+    }
+
+   
+  }
+}
+
+  @media (max-width: 768px) {
+    padding: 48px 0 0;
+
+    .approach-header {
+      width: 100%;
+      margin: 0;
+      padding: 1rem clamp(16px, 5vw, 24px);
+      flex-direction: column;
+      gap: 8px;
+
+      .label { font-size: 1.4rem; color: #9b9b9b; margin: 0; }
+      h2 { font-size: 2rem; line-height: 1.15; margin: 0; }
+      .sub { font-size: 1.6rem; color: #b5b5b5; margin: 8px 0 2rem 0; max-width: none; }
+
+      .right-block {
+        width: 100% !important;
+      }
+    }
+
+    .steps {
+      margin-top: 16px;
+
+      .step {
+        /* фон берётся из step.color; скругляем и делаем аккуратной строкой */
+
+        .step-header {
+          width: 100%;
+          padding: 1.8rem clamp(16px, 5vw, 24px);
+          gap: 12px;
+
+          .step-left { flex-basis: 36px; display: none; }
+          .step-right {max-width: 100% !important; }
+          .step-icon img { width: 25px; height: 25px; }
+
+          .step-title { font-size: 1.2rem; font-weight: 100; }
+          .step-description { display: none; } /* как на макете — только заголовок */
+        }
+      }
+
+      /* слегка различим разделители на серых шагах */
+      .step + .step { border-top: 1px solid rgba(255,255,255,0.06); }
+
+      /* активную (синюю) делаем более яркой — текст точно белый */
+      .step[style*="#1B3DFF"],
+      .step.active {
+        color: #fff;
+        .step-title { color: #fff; }
+        .step-icon img { filter: brightness(100); }
+      }
+    }
+  }
+
+}

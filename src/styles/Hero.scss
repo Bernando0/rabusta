@@ -1,0 +1,112 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Manrope', sans-serif;
+  color: white;
+
+  spline-viewer{
+    z-index: 10;
+  }
+
+ &__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-color: #1B3DFF; // чистый синий фон
+
+  spline-viewer {
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+}
+
+
+&__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+  &__title {
+    font-size: clamp(3rem, 12vw, 10rem);
+    font-weight: 800;
+    margin-bottom: 2rem;
+  }
+  &__title-img {
+    width: 80vw !important;
+  }
+
+  &__cta {
+  border-radius: 16px;
+  border: 1px solid #4561ff;
+  background: rgba(27, 61, 255, 0.253);
+  backdrop-filter: blur(2px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(25, 54, 216, 0.705);
+    backdrop-filter: blur(12px);
+    scale: 1.04;
+  }
+}
+
+  &__steam {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    width: 100px;
+    height: 200px;
+    z-index: 1;
+    pointer-events: none;
+    transform: translateX(-50%);
+
+    .steam {
+      position: absolute;
+      bottom: 0;
+      width: 20px;
+      height: 80px;
+      background: radial-gradient(ellipse at center, rgba(255,255,255,0.3) 0%, transparent 80%);
+      border-radius: 50%;
+      animation: steamRise 3s infinite ease-in-out;
+    }
+
+    .steam:nth-child(2) {
+      left: 30px;
+      animation-delay: 1s;
+    }
+
+    .steam:nth-child(3) {
+      left: -30px;
+      animation-delay: 2s;
+    }
+
+    @keyframes steamRise {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.5;
+      }
+      100% {
+        transform: translateY(-100px) scale(1.5);
+        opacity: 0;
+      }
+    }
+  }
+}
